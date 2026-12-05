@@ -24,7 +24,7 @@ Phạm vi: chỉ `content/`, theo TASKS.md. Muse 3 làm âm thanh + số liệu/
 
 - **Loại:** Đánh thường — Slot 1
 - **Hệ:** light
-- **VFX chính:** `light_projectile` kiểu Sakuga + `wind_impact_01`
+- **VFX chính:** `vfx/pvfx/holy-lance-flight.png` (bay) + `vfx/pvfx/holy-lance-impact.png` (chạm) + `wind_impact_01`
 - **Sát thương:** 6 (theo code v17 trong file v1)
 - **Cooldown:** 0,4 s (theo code v17 trong file v1)
 - **Tầm:** 900 (theo code v17 trong file v1)

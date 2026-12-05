@@ -24,7 +24,7 @@ Phạm vi: chỉ `content/`, theo TASKS.md. Muse 3 làm âm thanh + số liệu/
 
 - **Loại:** Đánh thường — Slot 1
 - **Hệ:** water
-- **VFX chính:** `water_projectile` (Sakuga water)
+- **VFX chính:** `vfx/pvfx/water-bolt-flight.png` (bay) + `vfx/pvfx/water-bolt-impact.png` (chạm)
 - **Sát thương:** 6 (theo code v17 trong file v1)
 - **Cooldown:** 0,4 s (theo code v17 trong file v1)
 - **Tầm:** 800 (theo code v17 trong file v1)

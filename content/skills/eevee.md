@@ -86,7 +86,7 @@ Sát thương đăng ký đúng lúc `impact_ms`, không phải lúc bấm nút.
 
 - **Loại:** Chiêu tầm trung — Slot 3
 - **Hệ:** normal
-- **VFX chính:** `light_projectile` nhỏ ×3
+- **VFX chính:** `vfx/pvfx/holy-lance-flight.png` nhỏ ×3 (bay) + `vfx/pvfx/holy-lance-impact.png` (chạm)
 - **Sát thương:** 5/viên × 5 viên = 25 (nếu cả 5 trúng) (theo code v17 trong file v1)
 - **Cooldown:** 7 s (theo code v17 trong file v1)
 - **Tầm:** 650 (theo code v17 trong file v1)

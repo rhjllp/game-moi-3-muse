@@ -55,7 +55,7 @@ Sát thương đăng ký đúng lúc `impact_ms`, không phải lúc bấm nút.
 
 - **Loại:** Chiêu tầm trung — Slot 2
 - **Hệ:** light
-- **VFX chính:** `light_projectile` (Sakuga light)
+- **VFX chính:** `vfx/pvfx/holy-lance-flight.png` (bay) + `vfx/pvfx/holy-lance-impact.png` (chạm)
 - **Sát thương:** 3,2/lần, tối đa ~12 lần ≈ 38 (tia 1,2 s, tick 0,1 s) (theo code v17 trong file v1)
 - **Cooldown:** 6 s (theo code v17 trong file v1)
 - **Tầm:** 540 (theo code v17 trong file v1)

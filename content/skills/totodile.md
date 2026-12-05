@@ -55,7 +55,7 @@ Sát thương đăng ký đúng lúc `impact_ms`, không phải lúc bấm nút.
 
 - **Loại:** Chiêu tầm trung — Slot 2
 - **Hệ:** water
-- **VFX chính:** `water_projectile`
+- **VFX chính:** `vfx/pvfx/water-bolt-flight.png` (bay) + `vfx/pvfx/water-bolt-impact.png` (chạm)
 - **Sát thương:** 3/lần, tối đa ~10 lần ≈ 30 (tia 1,0 s, tick 0,1 s) (theo code v17 trong file v1)
 - **Cooldown:** 5 s (theo code v17 trong file v1)
 - **Tầm:** 420 (theo code v17 trong file v1)
