@@ -81,7 +81,7 @@ Cột "VFX" ghi hiệu ứng Sakuga ưu tiên; cột "Âm thanh" ghi file đích
 ### 3.2. Dialga — Thép/Rồng — spd 240 — HP 400
 | Slot | Chiêu | VFX | Âm thanh | Thời lượng ĐX | impact_ms ĐX | Sát thương / Cooldown / Tầm |
 |---|---|---|---|---|---|---|
-| 1 | Breath | `light_projectile` kiểu Sakuga + `wind_impact_01` | spell cast + whoosh | 0,70 s | 250 ms | 6 / 0,4 s / 900 |
+| 1 | Breath | `vfx/pvfx/holy-lance-flight.png` (bay) + `vfx/pvfx/holy-lance-impact.png` (chạm) + `wind_impact_01` | spell cast + whoosh | 0,70 s | 250 ms | 6 / 0,4 s / 900 |
 | 2 | Roar | `thunder_impact_01` + shockwave | roar trầm + impact | 1,10 s | 450 ms | 3,3/lần, tối đa ~11 lần ≈ 36 (tia 1,1 s, tick 0,1 s) / 6 s / 480 |
 | 3 | Warp | `dark_projectile_01` + teleport | teleport 1,37 s | 1,10 s | 450 ms | 2/lần × 5 lần ≈ 10 (vùng 2,6 s, tick 0,5 s) + làm chậm/kéo / 9 s / 800 |
 | 4 | Thunder | `thunder_strike_01` | lightning 2,5 s (cắt) | 1,40 s | 600 ms | 26 + choáng 0,7 s / 8 s / 900 |
@@ -117,7 +117,7 @@ Cột "VFX" ghi hiệu ứng Sakuga ưu tiên; cột "Âm thanh" ghi file đích
 ### 3.6. Keldeo — Nước/Đánh — spd 300 — HP 400
 | Slot | Chiêu | VFX | Âm thanh | Thời lượng ĐX | impact_ms ĐX | Sát thương / Cooldown / Tầm |
 |---|---|---|---|---|---|---|
-| 1 | AquaBolt | `water_projectile` (Sakuga water) | water cast + splash | 0,70 s | 250 ms | 6 / 0,4 s / 800 |
+| 1 | AquaBolt | `vfx/pvfx/water-bolt-flight.png` (bay) + `vfx/pvfx/water-bolt-impact.png` (chạm) | water cast + splash | 0,70 s | 250 ms | 6 / 0,4 s / 800 |
 | 2 | Bubble | `water_impact_01` nhỏ + bubble | bubble + splash nhẹ | 1,10 s | 450 ms | 14 + làm chậm 1,2 s / 5 s / 420 |
 | 3 | AquaJet | `water_slash_01` + dash | whoosh nước + splash | 1,10 s | 450 ms | 18 khi va chạm lúc lướt (f.bd mặc định) / 6 s / 500 |
 | 4 | Sword | `light_slash_01` + `water_slash_01` | sword swing + splash | 1,40 s | 600 ms | 24 + choáng 0,5 s / 8 s / 300 |
@@ -145,7 +145,7 @@ Cột "VFX" ghi hiệu ứng Sakuga ưu tiên; cột "Âm thanh" ghi file đích
 | Slot | Chiêu | VFX | Âm thanh | Thời lượng ĐX | impact_ms ĐX | Sát thương / Cooldown / Tầm |
 |---|---|---|---|---|---|---|
 | 1 | Psyshock | `light_slash_01` nhỏ | spell cast + zap nhẹ | 0,70 s | 250 ms | 6 / 0,4 s / 800 |
-| 2 | Psybeam | `light_projectile` (Sakuga light) | spell cast + laser nhẹ | 1,10 s | 450 ms | 3,2/lần, tối đa ~12 lần ≈ 38 (tia 1,2 s, tick 0,1 s) / 6 s / 540 |
+| 2 | Psybeam | `vfx/pvfx/holy-lance-flight.png` (bay) + `vfx/pvfx/holy-lance-impact.png` (chạm) | spell cast + laser nhẹ | 1,10 s | 450 ms | 3,2/lần, tối đa ~12 lần ≈ 38 (tia 1,2 s, tick 0,1 s) / 6 s / 540 |
 | 3 | Teleport | `dark_projectile_01` + blink | teleport 1,37 s | 1,10 s | 450 ms | 16 + choáng 0,3 s (đánh sau khi dịch chuyển) / 7 s / 520 |
 | 4 | Barrier | `light_shield_01` | magic shield 1,86 s | 1,40 s | 600 ms | 0 — hồi 5% HP tối đa (≈ 20 HP) + bất tử 1,2 s / 12 s / 0 (tự thân) |
 | 5 | Psystrike | `light_column_01` lớn + `light_impact_01` | spell cast + summon | 1,70 s | 650 ms | 42 + choáng 0,8 s / 18 s / 700 |
@@ -164,7 +164,7 @@ Cột "VFX" ghi hiệu ứng Sakuga ưu tiên; cột "Âm thanh" ghi file đích
 |---|---|---|---|---|---|---|
 | 1 | Tackle | dash + hit spark (PVFX) | punch + thud | 0,70 s | 250 ms | 8 (đánh thường cận chiến, BD) / 0,4 s / 300 |
 | 2 | Quick | slash nhanh (PVFX quickdraw) | whoosh + hit | 1,10 s | 450 ms | 14 khi va chạm lúc lướt / 5 s / 420 |
-| 3 | Swift | `light_projectile` nhỏ ×3 | spell cast + hit ×3 | 1,10 s | 450 ms | 5/viên × 5 viên = 25 (nếu cả 5 trúng) / 7 s / 650 |
+| 3 | Swift | `vfx/pvfx/holy-lance-flight.png` nhỏ ×3 (bay) + `vfx/pvfx/holy-lance-impact.png` (chạm) | spell cast + hit ×3 | 1,10 s | 450 ms | 5/viên × 5 viên = 25 (nếu cả 5 trúng) / 7 s / 650 |
 | 4 | Helping | `light_aura_01` (buff) | buff 1,49 s | 1,40 s | 600 ms | 0 — hồi 8% HP tối đa (≈ 29 HP) / 12 s / 0 (tự thân) |
 | 5 | Last | `light_impact_01` lớn | impact lớn + crit | 1,70 s | 650 ms | 36 / 18 s / 900 |
 
@@ -180,7 +180,7 @@ Cột "VFX" ghi hiệu ứng Sakuga ưu tiên; cột "Âm thanh" ghi file đích
 ### 3.13. Vaporeon — Nước — spd 280 — HP 400
 | Slot | Chiêu | VFX | Âm thanh | Thời lượng ĐX | impact_ms ĐX | Sát thương / Cooldown / Tầm |
 |---|---|---|---|---|---|---|
-| 1 | WaterGun | `water_projectile` | water cast + splash | 0,70 s | 250 ms | 6 / 0,4 s / 800 |
+| 1 | WaterGun | `vfx/pvfx/water-bolt-flight.png` (bay) + `vfx/pvfx/water-bolt-impact.png` (chạm) | water cast + splash | 0,70 s | 250 ms | 6 / 0,4 s / 800 |
 | 2 | HydroPump | `water_column_01` | water rush + splash lớn | 1,10 s | 450 ms | 3,2/lần, tối đa ~12 lần ≈ 38 (tia 1,2 s, tick 0,1 s) / 6 s / 420 |
 | 3 | MuddyWater | `water_impact_01` + `rock_impact_01` | splash + earth | 1,10 s | 450 ms | 20 / 7 s / 700 |
 | 4 | AquaRing | `water_shield_01` (loop hồi) | heal 1,9 s (cắt) | 1,40 s | 600 ms | 0 — hồi 7% HP tối đa (≈ 28 HP) + bất tử 0,6 s / 12 s / 0 (tự thân) |
@@ -217,7 +217,7 @@ Cột "VFX" ghi hiệu ứng Sakuga ưu tiên; cột "Âm thanh" ghi file đích
 | Slot | Chiêu | VFX | Âm thanh | Thời lượng ĐX | impact_ms ĐX | Sát thương / Cooldown / Tầm |
 |---|---|---|---|---|---|---|
 | 1 | Bite | `water_slash_01` nhỏ | bite + splash nhẹ | 0,70 s | 250 ms | 9 (đánh thường cận chiến, BD) / 0,45 s / 300 |
-| 2 | WaterGun | `water_projectile` | water cast + splash | 1,10 s | 450 ms | 3/lần, tối đa ~10 lần ≈ 30 (tia 1,0 s, tick 0,1 s) / 5 s / 420 |
+| 2 | WaterGun | `vfx/pvfx/water-bolt-flight.png` (bay) + `vfx/pvfx/water-bolt-impact.png` (chạm) | water cast + splash | 1,10 s | 450 ms | 3/lần, tối đa ~10 lần ≈ 30 (tia 1,0 s, tick 0,1 s) / 5 s / 420 |
 | 3 | Crunch | `water_slash_01` + `rock_slash_01` | crunch + thud | 1,10 s | 450 ms | 22 + choáng 0,4 s / 7 s / 420 |
 | 4 | AquaTail | `water_slash_01` lớn | splash + thud | 1,40 s | 600 ms | 16 + làm chậm 0,5 s / 8 s / 300 |
 | 5 | HydroPump | `water_column_01` lớn | water rush + splash lớn | 1,70 s | 650 ms | 36 / 18 s / 900 |
@@ -249,7 +249,7 @@ Cột "VFX" ghi hiệu ứng Sakuga ưu tiên; cột "Âm thanh" ghi file đích
 
 - [x] Sát thương, cooldown, tầm của 90 chiêu — đã điền số thật từ code v17 trong file v1 ngày 2026-12-05 (xem `content/v17-numbers.md`). Ngoại lệ: cooldown/tầm của Charizard vẫn `—` vì Charizard không có trong file v1; đánh thường Zekrom gây 0 trong file v1 (cần Muse 1 xác nhận).
 - [x] Chiêu nào là đánh thường: Slot 1 là đánh thường theo code v17 (hàm `cast()` slot 0; đánh thường cận chiến dùng `BD`, tầm xa dùng đạn `shoot()`).
-- [x] File VFX / âm thanh thực tế đã lên repo: 127 file trong `content/assets/` (45 PNG + 45 JSON VFX Sakuga, 34 OGG), ngày 2026-12-05 — xem `content/assets/README.md`. Còn thiếu 2 hiệu ứng `water_projectile` / `light_projectile` (Sakuga không có) và chưa có nhạc nền / tiếng kêu Pokémon.
+- [x] File VFX / âm thanh thực tế đã lên repo: 127 file trong `content/assets/` (45 PNG + 45 JSON VFX Sakuga, 34 OGG), ngày 2026-12-05 — xem `content/assets/README.md`. Nhạc nền đã có (2 loop CC0, xem `content/assets/audio/music/`). 2 hiệu ứng `water_projectile` / `light_projectile` (Sakuga không có) đã có file thật PVFX ngày 2026-12-05 trong `content/assets/vfx/pvfx/` (water bolt + holy lance, flight + impact) — mới chuẩn bị trong workspace, **chưa đẩy lên GitHub**. Chưa có tiếng kêu Pokémon (không dùng audio Nintendo).
 - [ ] Chưa test đồng bộ âm thanh + hình ảnh trong trận thật; chưa test hiệu năng atlas 2048 px trên điện thoại — Muse 1 cần dùng bản 1024 / 512 px.
 - [x] Các file còn lại của Việc 3 đã làm xong và đã lên repo ngày 2026-12-05: `content/unlock.md`, `content/balance.md`, `content/bot-difficulty.md`, `content/lobby-copy.md`, `test/checklist.md`, `test/bugs.md`.
 - [ ] Ghi công bắt buộc: Sakuga — `@KanaWorks_AI`; Vinish — `VFX by vinish.dev (CC BY 4.0)`; PVFX — CC0 không bắt buộc nhưng nên ghi; SpritePilot / Proving Ground / plinkfx / Kenney — CC0 không bắt buộc.
