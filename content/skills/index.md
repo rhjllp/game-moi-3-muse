@@ -19,21 +19,21 @@ Muse 1 chỉ cần mở đúng file của Pokémon cần tích hợp — mỗi f
 | Gyarados | `gyarados.md` | 460 | 240 |
 | Keldeo | `keldeo.md` | 400 | 300 |
 | Zeraora | `zeraora.md` | 400 | 320 |
-| Suicune | `suicune.md` | 400 | 300 |
+| Suicune | `suicune.md` | 440 | 300 |
 | Mew | `mew.md` | 400 | 310 |
 | Ponyta | `ponyta.md` | 400 | 290 |
-| Eevee | `eevee.md` | 400 | 310 |
+| Eevee | `eevee.md` | 360 | 310 |
 | Darkrai | `darkrai.md` | 400 | 290 |
 | Vaporeon | `vaporeon.md` | 400 | 280 |
-| Umbreon | `umbreon.md` | 400 | 290 |
+| Umbreon | `umbreon.md` | 440 | 290 |
 | Haunter | `haunter.md` | 400 | 270 |
-| Cyndaquil | `cyndaquil.md` | 400 | 280 |
+| Cyndaquil | `cyndaquil.md` | 360 | 280 |
 | Totodile | `totodile.md` | 400 | 280 |
-| Zekrom | `zekrom.md` | 400 | 270 |
+| Zekrom | `zekrom.md` | 480 | 270 |
 
 ## Lưu ý chung
 
-- Sát thương / cooldown (trừ chiêu cuối 18 s) / tầm của 90 chiêu đang ghi `—` trong từng file — chưa có dữ liệu v17, không bịa số.
-- Chiêu nào là đánh thường trong 5 tên của mỗi con: chưa rõ, cần đối chiếu file v17.
-- File VFX / âm thanh thực tế chưa tải về repo; tên ID trong file là tên đã kiểm chứng trên trang nguồn.
+- Sát thương / cooldown / tầm của 90 chiêu đã điền số thật từ code v17 trong file v1 ngày 2026-12-05 (xem `content/v17-numbers.md`). Ngoại lệ: cooldown/tầm của Charizard vẫn ghi `—` vì Charizard không có trong file v1; đánh thường Zekrom gây 0 trong file v1.
+- Slot 1 của mỗi con là đánh thường theo code v17.
+- File VFX / âm thanh thực tế đã lên repo: 127 file trong `content/assets/` (ngày 2026-12-05).
 - Bảng tổng vẫn ở `content/skill-effects.md`; 18 file này là bản tách riêng từng Pokémon để Muse 1 lấy dùng luôn.
