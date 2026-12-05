@@ -114,7 +114,7 @@ Chuẩn file đích: **OGG, 44,1 / 48 kHz, peak dưới -1 dBTP, whoosh/impact k
 | Pokémon gục | `faint.ogg` | Proving Ground death / enemy poof + tone trầm xuống 0,8–1,0 s | 0,80–1,00 s |
 | Thắng | `victory.ogg` | Proving Ground victory sting + Kenney Music Jingles | 1,0–2,0 s |
 | Thua | `defeat.ogg` | Proving Ground game over sting | 1,0–2,0 s |
-| Nhạc nền trận | `music_battle.ogg` — CHƯA CHỌN | Chưa có pack CC0 nào chốt trong lần này — cần Muse 1 duyệt riêng | loop 60–90 s |
+| Nhạc nền trận | `music_battle_jrpg.ogg` (113,67 s) hoặc `music_battle_cynic.ogg` (92,08 s) — ĐÃ TẢI, trong `content/assets/audio/music/` | OpenGameArt CC0, đã kiểm chứng ngày 2026-12-05 — xem `content/assets/README.md` mục 2.4 | loop 92–114 s |
 
 ## 3. NGUỒN KHÔNG ĐƯỢC DÙNG — CẢNH BÁO BẢN QUYỀN
 
@@ -140,7 +140,7 @@ Chuẩn file đích: **OGG, 44,1 / 48 kHz, peak dưới -1 dBTP, whoosh/impact k
 
 - [ ] Chưa tải file âm thanh thực tế về repo (ZIP chưa tải, file OGG chưa chọn).
 - [ ] Chưa nghe thử từng file trong trận đấu thật (chưa có file v17).
-- [ ] Chưa chọn nhạc nền trận đấu.
+- [x] Đã chọn + tải nhạc nền trận đấu: 2 loop CC0 trong `content/assets/audio/music/` (JRPG Epic Rock Battle 113,67 s + Cynic Battle Loop 92,08 s), ngày 2026-12-05. Chưa chọn nhạc sảnh / nhạc thắng riêng.
 - [ ] Chưa có tiếng kêu riêng từng Pokémon — KHÔNG dùng tiếng kêu chính thức của Pokémon khi chưa có quyết định bản quyền.
 - [ ] Chưa đối chiếu thời điểm phát tiếng với `impact_ms` trong file v17 (file v17 chưa có trong repo).
 
