@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "app": "pvfx",
+    "version": "1"
+  },
+  "textures": [
+    {
+      "format": "RGBA8888",
+      "frames": [
+        {
+          "anchor": {
+            "x": 0.8888888888888888,
+            "y": 0.5
+          },
+          "filename": "holy-lance-flight_0000",
+          "frame": {
+            "h": 24,
+            "w": 64,
+            "x": 0,
+            "y": 168
+          },
+          "rotated": false,
+          "sourceSize": {
+            "h": 28,
+            "w": 72
+          },
+          "spriteSourceSize": {
+            "h": 24,
+            "w": 64,
+            "x": 5,
+            "y": 2
+          },
+          "trimmed": true
+        },
+        {
+          "anchor": {
+            "x": 0.8888888888888888,
+            "y": 0.5
+          },
+          "filename": "holy-lance-flight_0001",
+          "frame": {
+            "h": 24,
+            "w": 66,
+            "x": 0,
+            "y": 48
+          },
+          "rotated": false,
+          "sourceSize": {
+            "h": 28,
+            "w": 72
+          },
+          "spriteSourceSize": {
+            "h": 24,
+            "w": 66,
+            "x": 3,
+            "y": 2
+          },
+          "trimmed": true
+        },
+        {
+          "anchor": {
+            "x": 0.8888888888888888,
+            "y": 0.5
+          },
+          "filename": "holy-lance-flight_0002",
+          "frame": {
+            "h": 24,
+            "w": 68,
+            "x": 0,
+            "y": 0
+          },
+          "rotated": false,
+          "sourceSize": {
+            "h": 28,
+            "w": 72
+          },
+          "spriteSourceSize": {
+            "h": 24,
+            "w": 68,
+            "x": 3,
+            "y": 2
+          },
+          "trimmed": true
+        },
+        {
+          "anchor": {
+            "x": 0.8888888888888888,
+            "y": 0.5
+          },
+          "filename": "holy-lance-flight_0003",
+          "frame": {
+            "h": 24,
+            "w": 67,
+            "x": 0,
+            "y": 24
+          },
+          "rotated": false,
+          "sourceSize": {
+            "h": 28,
+            "w": 72
+          },
+          "spriteSourceSize": {
+            "h": 24,
+            "w": 67,
+            "x": 2,
+            "y": 2
+          },
+          "trimmed": true
+        },
+        {
+          "anchor": {
+            "x": 0.8888888888888888,
+            "y": 0.5
+          },
+          "filename": "holy-lance-flight_0004",
+          "frame": {
+            "h": 24,
+            "w": 66,
+            "x": 0,
+            "y": 72
+          },
+          "rotated": false,
+          "sourceSize": {
+            "h": 28,
+            "w": 72
+          },
+          "spriteSourceSize": {
+            "h": 24,
+            "w": 66,
+            "x": 3,
+            "y": 2
+          },
+          "trimmed": true
+        },
+        {
+          "anchor": {
+            "x": 0.8888888888888888,
+            "y": 0.5
+          },
+          "filename": "holy-lance-flight_0005",
+          "frame": {
+            "h": 24,
+            "w": 66,
+            "x": 0,
+            "y": 96
+          },
+          "rotated": false,
+          "sourceSize": {
+            "h": 28,
+            "w": 72
+          },
+          "spriteSourceSize": {
+            "h": 24,
+            "w": 66,
+            "x": 3,
+            "y": 2
+          },
+          "trimmed": true
+        },
+        {
+          "anchor": {
+            "x": 0.8888888888888888,
+            "y": 0.5
+          },
+          "filename": "holy-lance-flight_0006",
+          "frame": {
+            "h": 24,
+            "w": 66,
+            "x": 0,
+            "y": 120
+          },
+          "rotated": false,
+          "sourceSize": {
+            "h": 28,
+            "w": 72
+          },
+          "spriteSourceSize": {
+            "h": 24,
+            "w": 66,
+            "x": 3,
+            "y": 2
+          },
+          "trimmed": true
+        },
+        {
+          "anchor": {
+            "x": 0.8888888888888888,
+            "y": 0.5
+          },
+          "filename": "holy-lance-flight_0007",
+          "frame": {
+            "h": 24,
+            "w": 66,
+            "x": 0,
+            "y": 144
+          },
+          "rotated": false,
+          "sourceSize": {
+            "h": 28,
+            "w": 72
+          },
+          "spriteSourceSize": {
+            "h": 24,
+            "w": 66,
+            "x": 3,
+            "y": 2
+          },
+          "trimmed": true
+        }
+      ],
+      "image": "sprite-sheet.png",
+      "scale": 1,
+      "size": {
+        "h": 192,
+        "w": 68
+      }
+    }
+  ]
+}

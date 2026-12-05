@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "app": "pvfx",
+    "version": "1"
+  },
+  "textures": [
+    {
+      "format": "RGBA8888",
+      "frames": [
+        {
+          "anchor": {
+            "x": 0.7142857142857143,
+            "y": 0.5
+          },
+          "filename": "water-bolt-flight_0000",
+          "frame": {
+            "h": 20,
+            "w": 45,
+            "x": 0,
+            "y": 0
+          },
+          "rotated": false,
+          "sourceSize": {
+            "h": 28,
+            "w": 56
+          },
+          "spriteSourceSize": {
+            "h": 20,
+            "w": 45,
+            "x": 5,
+            "y": 4
+          },
+          "trimmed": true
+        },
+        {
+          "anchor": {
+            "x": 0.7142857142857143,
+            "y": 0.5
+          },
+          "filename": "water-bolt-flight_0001",
+          "frame": {
+            "h": 20,
+            "w": 41,
+            "x": 45,
+            "y": 0
+          },
+          "rotated": false,
+          "sourceSize": {
+            "h": 28,
+            "w": 56
+          },
+          "spriteSourceSize": {
+            "h": 20,
+            "w": 41,
+            "x": 9,
+            "y": 4
+          },
+          "trimmed": true
+        },
+        {
+          "anchor": {
+            "x": 0.7142857142857143,
+            "y": 0.5
+          },
+          "filename": "water-bolt-flight_0002",
+          "frame": {
+            "h": 20,
+            "w": 41,
+            "x": 86,
+            "y": 0
+          },
+          "rotated": false,
+          "sourceSize": {
+            "h": 28,
+            "w": 56
+          },
+          "spriteSourceSize": {
+            "h": 20,
+            "w": 41,
+            "x": 9,
+            "y": 4
+          },
+          "trimmed": true
+        },
+        {
+          "anchor": {
+            "x": 0.7142857142857143,
+            "y": 0.5
+          },
+          "filename": "water-bolt-flight_0003",
+          "frame": {
+            "h": 20,
+            "w": 38,
+            "x": 41,
+            "y": 20
+          },
+          "rotated": false,
+          "sourceSize": {
+            "h": 28,
+            "w": 56
+          },
+          "spriteSourceSize": {
+            "h": 20,
+            "w": 38,
+            "x": 12,
+            "y": 4
+          },
+          "trimmed": true
+        },
+        {
+          "anchor": {
+            "x": 0.7142857142857143,
+            "y": 0.5
+          },
+          "filename": "water-bolt-flight_0004",
+          "frame": {
+            "h": 20,
+            "w": 38,
+            "x": 79,
+            "y": 20
+          },
+          "rotated": false,
+          "sourceSize": {
+            "h": 28,
+            "w": 56
+          },
+          "spriteSourceSize": {
+            "h": 20,
+            "w": 38,
+            "x": 12,
+            "y": 4
+          },
+          "trimmed": true
+        },
+        {
+          "anchor": {
+            "x": 0.7142857142857143,
+            "y": 0.5
+          },
+          "filename": "water-bolt-flight_0005",
+          "frame": {
+            "h": 20,
+            "w": 41,
+            "x": 0,
+            "y": 20
+          },
+          "rotated": false,
+          "sourceSize": {
+            "h": 28,
+            "w": 56
+          },
+          "spriteSourceSize": {
+            "h": 20,
+            "w": 41,
+            "x": 9,
+            "y": 4
+          },
+          "trimmed": true
+        }
+      ],
+      "image": "sprite-sheet.png",
+      "scale": 1,
+      "size": {
+        "h": 40,
+        "w": 127
+      }
+    }
+  ]
+}
