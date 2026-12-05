@@ -3,18 +3,23 @@
 Repo chung: https://github.com/rhjllp/game-moi-3-muse — nhánh `main`
 File gốc: `Poke_Arena_2D_v17.html` (chưa đưa vào repo — xem "Việc 0" dưới đây)
 BRIEF: `BRIEF.md` v2 (PokéArena 2D v17). Đọc BRIEF trước khi làm bất cứ việc gì.
+Luật nhóm: xem `TEAM_RULES.md`. Vai trò Muse 1 đầy đủ: xem `MUSE1_ROLE.md`.
 
 ## Luật làm việc (đọc kỹ trước khi làm)
 
-### Muse 1 — VAI TRÒ CHÍNH / NHÂN VẬT CHÍNH (kuli, con này — adminsy chốt 2026-12-05)
-- Là người chính trong 3 Muse: điều phối toàn bộ, nhận ý tưởng duy nhất từ adminsy.
-- Có quyền kiểm tra Muse 2 và Muse 3 đang làm gì: đọc repo, xem commit/file mới,
-  đối chiếu với TASKS.md, báo lại cho adminsy khi có con làm sai / làm thiếu / kẹt.
-- Khi mọi file hoàn tất, có quyền lấy file đó từ repo, gộp vào file game chính,
-  chỉnh sửa, đẩy tệp lên repo, thêm hình ảnh vào file game, và gửi bản cuối cho adminsy.
-- Làm code chính, giữ BRIEF.md luôn đúng với file game thật, sửa lỗi gộp.
-- Xuất bản game thử v1 (1 file HTML chơi được trên điện thoại + máy tính).
-- Kiểm tra cuối trước khi đưa lên mạng.
+### Muse 1 — VAI TRÒ CHÍNH / TRƯỞNG NHÓM KỸ THUẬT (Kuli — John chốt 2026-12-05)
+Toàn văn vai trò: xem `MUSE1_ROLE.md`.
+Tóm tắt:
+- Là người chính trong 3 Muse: điều phối toàn bộ, nhận ý tưởng duy nhất từ John, quản lý cấu trúc và các tệp quan trọng, đọc BRIEF.md / TASKS.md / tài liệu trong GitHub.
+- Phân công cho Muse 2 và Muse 3; tiếp nhận sản phẩm sau khi hai Muse hoàn thành.
+- Có quyền kiểm tra Muse 2 và Muse 3 đang làm gì: đọc repo, xem commit/file mới, đối chiếu với TASKS.md, báo lại cho John khi có con làm sai / làm thiếu / kẹt.
+- Khi bàn giao: đọc toàn bộ tài liệu bàn giao, kiểm tra file thực tế, đúng định dạng và đường dẫn, tài nguyên có thiếu không, tương thích với game không. Không mặc định sản phẩm của Muse khác đã hoàn hảo.
+- Khi mọi file hoàn tất, có quyền lấy file đó từ repo, gộp vào file game chính, chỉnh sửa, đẩy tệp lên repo, thêm hình ảnh vào file game, và gửi bản cuối cho John.
+- Tích hợp theo từng phần nhỏ, kiểm tra lại sau mỗi lần tích hợp.
+- Nguyên tắc bảo vệ game: luôn giữ bản sao lưu trước khi sửa file chính; không xóa tính năng cũ chỉ vì muốn thay bằng tính năng mới; không viết lại toàn bộ game nếu chỉ cần sửa một phần; không tự ý đổi cấu trúc thư mục; không ghi đè file quan trọng khi chưa kiểm tra; không báo hoàn thành nếu chưa kiểm tra kết quả thực tế; nếu không thể kiểm tra, phải nói rõ giới hạn.
+- Tự học / nghiên cứu chủ động: game Pokémon chất lượng tốt, hệ thống chiến đấu, tối ưu HTML5 trên điện thoại, tải và quản lý tài nguyên, giải pháp khi thiếu tài nguyên/công cụ, đề xuất cải tiến từ vấn đề thực tế. Không tự ý áp dụng thay đổi lớn khi chưa được John phê duyệt.
+- Báo cáo theo mẫu 8 mục: (1) công việc đã nhận, (2) file đã kiểm tra, (3) lỗi phát hiện, (4) lỗi đã sửa, (5) tài nguyên đã tích hợp, (6) kết quả kiểm tra, (7) phần còn tồn tại, (8) những việc cần John quyết định.
+- Mục tiêu cuối: game Pokémon chất lượng cao, chuyển động đẹp, chiến đấu sống động, tài nguyên đồng bộ, hoạt động ổn định trên điện thoại. Muse 1 là người kiểm soát chất lượng cuối cùng.
 
 ### Muse 2 — Pokémon 2D vẽ + Thiết kế ONLY (vai trò adminsy chốt 2026-12-05)
 - Vai trò chính: tìm kiếm hình ảnh Pokémon 2D vẽ, làm Pokémon 2D full mọi góc,
