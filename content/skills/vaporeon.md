@@ -2,22 +2,22 @@
 
 File: `content/skills/vaporeon.md`
 Ngày: 2026-12-05
-Trạng thái: **ĐÃ TẠO — CHƯA KIỂM TRA TRONG GAME** (chưa có file v17 để đối chiếu, chưa test tay).
+Trạng thái: **ĐÃ TẠO — ĐÃ ĐỐI CHIẾU SỐ LIỆU VỚI FILE V1, CHƯA KIỂM TRA TRONG GAME** (số liệu đã đối chiếu với `PokeArena_v1_test.html` ngày 2026-12-05 — xem `content/v17-numbers.md`; chưa test tay trong game).
 Phạm vi: chỉ `content/`, theo TASKS.md. Muse 3 làm âm thanh + số liệu/cảm giác của chiêu, KHÔNG vẽ lại hình (hình là việc Muse 2).
 
 ## Thông tin Pokémon
 
 - **Pokémon:** Vaporeon
 - **Hệ:** Nước
-- **HP:** 400 (theo BRIEF)
-- **Tốc độ:** 280 (theo BRIEF)
-- **Số chiêu:** 5 (1 đánh thường + 4 chiêu theo BRIEF; chưa rõ chiêu nào là đánh thường — cần đối chiếu file v17)
+- **HP:** 400 (theo BRIEF, khớp code v17 trong file v1)
+- **Tốc độ:** 280 (theo BRIEF, khớp code v17 trong file v1)
+- **Số chiêu:** 5 (1 đánh thường + 4 chiêu theo BRIEF; Slot 1 là đánh thường theo code v17 — xem `content/v17-numbers.md`).
 
 ## Cách dùng file này (cho Muse 1)
 
 1. Mở file này là đủ để tích hợp 5 chiêu của Pokémon này — không cần mò lại bảng tổng `content/skill-effects.md`.
 2. Mỗi chiêu có đủ: VFX chính (ID Sakuga), 5 lớp hiệu ứng, âm thanh cast + impact, timing và `impact_ms`.
-3. Sát thương / cooldown / tầm đang ghi `—` vì file v17 chưa có trong repo — điền số thật khi có file v17, không dùng số trong file này làm số thật.
+3. Sát thương / cooldown / tầm đã điền số thật từ code v17 trong file v1 (`PokeArena_v1_test.html`, ngày 2026-12-05) — xem chi tiết + cách tính trong `content/v17-numbers.md`. Riêng Charizard: cooldown/tầm vẫn ghi `—` vì không có trong file v1.
 4. Ghi công bắt buộc: Sakuga — `@KanaWorks_AI`; Vinish — `VFX by vinish.dev (CC BY 4.0)`; PVFX / SpritePilot / Proving Ground / plinkfx / Kenney — CC0, không bắt buộc nhưng nên ghi.
 
 ## Chiêu 1: WaterGun
@@ -25,9 +25,9 @@ Phạm vi: chỉ `content/`, theo TASKS.md. Muse 3 làm âm thanh + số liệu/
 - **Loại:** Đánh thường — Slot 1
 - **Hệ:** water
 - **VFX chính:** `water_projectile`
-- **Sát thương:** — (chưa có dữ liệu v17, không bịa số)
-- **Cooldown:** — (chưa có dữ liệu v17)
-- **Tầm:** — (chưa có dữ liệu v17)
+- **Sát thương:** 6 (theo code v17 trong file v1)
+- **Cooldown:** 0,4 s (theo code v17 trong file v1)
+- **Tầm:** 800 (theo code v17 trong file v1)
 
 ### Timing (đề xuất v2 lộng lẫy)
 
@@ -49,16 +49,16 @@ Sát thương đăng ký đúng lúc `impact_ms`, không phải lúc bấm nút.
 
 - VFX: lấy ID Sakuga trong mục trên, dùng bản atlas 1024 px (hoặc 512 px) cho mobile, không lấy cả 90 hiệu ứng. Dự phòng: PVFX Foundry (CC0) hoặc Vinish (CC BY 4.0, ghi công).
 - Âm thanh: 1 chiêu = 2 tiếng chính (cast lúc bắt đầu + impact lúc chạm), lớp aftermath fade out, không cắt đột ngột. File đích OGG, 44,1/48 kHz, peak dưới -1 dBTP.
-- Khi file v17 vào repo: đối chiếu và điền sát thương / cooldown / tầm thật vào bảng trên, thay `—` bằng số thật.
+- Đã đối chiếu file v1 ngày 2026-12-05 — số liệu đã điền ở bảng trên; xem chi tiết + cách tính trong `content/v17-numbers.md`.
 
 ## Chiêu 2: HydroPump
 
 - **Loại:** Chiêu tầm trung — Slot 2
 - **Hệ:** water
 - **VFX chính:** `water_column_01`
-- **Sát thương:** — (chưa có dữ liệu v17, không bịa số)
-- **Cooldown:** — (chưa có dữ liệu v17)
-- **Tầm:** — (chưa có dữ liệu v17)
+- **Sát thương:** 3,2/lần, tối đa ~12 lần ≈ 38 (tia 1,2 s, tick 0,1 s) (theo code v17 trong file v1)
+- **Cooldown:** 6 s (theo code v17 trong file v1)
+- **Tầm:** 420 (theo code v17 trong file v1)
 
 ### Timing (đề xuất v2 lộng lẫy)
 
@@ -80,16 +80,16 @@ Sát thương đăng ký đúng lúc `impact_ms`, không phải lúc bấm nút.
 
 - VFX: lấy ID Sakuga trong mục trên, dùng bản atlas 1024 px (hoặc 512 px) cho mobile, không lấy cả 90 hiệu ứng. Dự phòng: PVFX Foundry (CC0) hoặc Vinish (CC BY 4.0, ghi công).
 - Âm thanh: 1 chiêu = 2 tiếng chính (cast lúc bắt đầu + impact lúc chạm), lớp aftermath fade out, không cắt đột ngột. File đích OGG, 44,1/48 kHz, peak dưới -1 dBTP.
-- Khi file v17 vào repo: đối chiếu và điền sát thương / cooldown / tầm thật vào bảng trên, thay `—` bằng số thật.
+- Đã đối chiếu file v1 ngày 2026-12-05 — số liệu đã điền ở bảng trên; xem chi tiết + cách tính trong `content/v17-numbers.md`.
 
 ## Chiêu 3: MuddyWater
 
 - **Loại:** Chiêu tầm trung — Slot 3
 - **Hệ:** water
 - **VFX chính:** `water_impact_01` + `rock_impact_01`
-- **Sát thương:** — (chưa có dữ liệu v17, không bịa số)
-- **Cooldown:** — (chưa có dữ liệu v17)
-- **Tầm:** — (chưa có dữ liệu v17)
+- **Sát thương:** 20 (theo code v17 trong file v1)
+- **Cooldown:** 7 s (theo code v17 trong file v1)
+- **Tầm:** 700 (theo code v17 trong file v1)
 
 ### Timing (đề xuất v2 lộng lẫy)
 
@@ -111,16 +111,16 @@ Sát thương đăng ký đúng lúc `impact_ms`, không phải lúc bấm nút.
 
 - VFX: lấy ID Sakuga trong mục trên, dùng bản atlas 1024 px (hoặc 512 px) cho mobile, không lấy cả 90 hiệu ứng. Dự phòng: PVFX Foundry (CC0) hoặc Vinish (CC BY 4.0, ghi công).
 - Âm thanh: 1 chiêu = 2 tiếng chính (cast lúc bắt đầu + impact lúc chạm), lớp aftermath fade out, không cắt đột ngột. File đích OGG, 44,1/48 kHz, peak dưới -1 dBTP.
-- Khi file v17 vào repo: đối chiếu và điền sát thương / cooldown / tầm thật vào bảng trên, thay `—` bằng số thật.
+- Đã đối chiếu file v1 ngày 2026-12-05 — số liệu đã điền ở bảng trên; xem chi tiết + cách tính trong `content/v17-numbers.md`.
 
 ## Chiêu 4: AquaRing
 
 - **Loại:** Chiêu mạnh — Slot 4
 - **Hệ:** water
 - **VFX chính:** `water_shield_01` (loop hồi)
-- **Sát thương:** — (chưa có dữ liệu v17, không bịa số)
-- **Cooldown:** — (chưa có dữ liệu v17)
-- **Tầm:** — (chưa có dữ liệu v17)
+- **Sát thương:** 0 — hồi 7% HP tối đa (≈ 28 HP) + bất tử 0,6 s (theo code v17 trong file v1)
+- **Cooldown:** 12 s (theo code v17 trong file v1)
+- **Tầm:** 0 (tự thân) (theo code v17 trong file v1)
 
 ### Timing (đề xuất v2 lộng lẫy)
 
@@ -142,16 +142,16 @@ Sát thương đăng ký đúng lúc `impact_ms`, không phải lúc bấm nút.
 
 - VFX: lấy ID Sakuga trong mục trên, dùng bản atlas 1024 px (hoặc 512 px) cho mobile, không lấy cả 90 hiệu ứng. Dự phòng: PVFX Foundry (CC0) hoặc Vinish (CC BY 4.0, ghi công).
 - Âm thanh: 1 chiêu = 2 tiếng chính (cast lúc bắt đầu + impact lúc chạm), lớp aftermath fade out, không cắt đột ngột. File đích OGG, 44,1/48 kHz, peak dưới -1 dBTP.
-- Khi file v17 vào repo: đối chiếu và điền sát thương / cooldown / tầm thật vào bảng trên, thay `—` bằng số thật.
+- Đã đối chiếu file v1 ngày 2026-12-05 — số liệu đã điền ở bảng trên; xem chi tiết + cách tính trong `content/v17-numbers.md`.
 
 ## Chiêu 5: Surf
 
 - **Loại:** Chiêu cuối — Slot 5
 - **Hệ:** water
 - **VFX chính:** `water_column_01` lớn + `water_impact_01` lớn
-- **Sát thương:** — (chưa có dữ liệu v17, không bịa số)
-- **Cooldown:** 18 s (chiêu cuối, theo BRIEF)
-- **Tầm:** — (chưa có dữ liệu v17)
+- **Sát thương:** 38 (theo code v17 trong file v1)
+- **Cooldown:** 18 s (chiêu cuối, theo BRIEF — khớp code v17 trong file v1)
+- **Tầm:** 900 (theo code v17 trong file v1)
 
 ### Timing (đề xuất v2 lộng lẫy)
 
@@ -173,4 +173,4 @@ Sát thương đăng ký đúng lúc `impact_ms`, không phải lúc bấm nút.
 
 - VFX: lấy ID Sakuga trong mục trên, dùng bản atlas 1024 px (hoặc 512 px) cho mobile, không lấy cả 90 hiệu ứng. Dự phòng: PVFX Foundry (CC0) hoặc Vinish (CC BY 4.0, ghi công).
 - Âm thanh: 1 chiêu = 2 tiếng chính (cast lúc bắt đầu + impact lúc chạm), lớp aftermath fade out, không cắt đột ngột. File đích OGG, 44,1/48 kHz, peak dưới -1 dBTP.
-- Khi file v17 vào repo: đối chiếu và điền sát thương / cooldown / tầm thật vào bảng trên, thay `—` bằng số thật.
+- Đã đối chiếu file v1 ngày 2026-12-05 — số liệu đã điền ở bảng trên; xem chi tiết + cách tính trong `content/v17-numbers.md`.
