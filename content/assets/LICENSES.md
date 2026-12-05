@@ -42,10 +42,11 @@ Pack: `content/assets/` (VFX + âm thanh). Toàn văn giấy phép Sakuga xem t�
 - `music_battle_cynic.ogg` — Nguồn: https://opengameart.org/content/cynic-battle-loop — Tác giả: cynicmusic / Ferk — Giấy phép: **CC0 1.0** — **không cần ghi công**.
 - Ghi công khuyến khích (không bắt buộc): `Music: JRPG Epic Rock Battle Theme #1 by HydroGene (CC0), Cynic Battle Loop by cynicmusic (CC0) via OpenGameArt`.
 
-## 6. PVFX Foundry — CHƯA CÓ FILE trong pack (chỉ dự phòng)
+## 6. PVFX Foundry — ĐÃ CÓ FILE trong pack (từ 2026-12-05)
 
-- Nguồn: https://nerijs.itch.io/pvfx-foundry
-- Giấy phép: **CC0 1.0** — không cần ghi công. Nếu sau này tải 2 hiệu ứng water bolt / holy lance về thì ghi: `VFX from PVFX Foundry by Pixel VFX Studio (CC0)` (khuyến khích, không bắt buộc).
+- Nguồn: https://nerijs.itch.io/pvfx-foundry — file xuất từ PVFX Studio https://pvfx.deimos.studio/ (bản web của pack 1.3.0), ngày 2026-12-05.
+- File trong pack: `content/assets/vfx/pvfx/` — water bolt (flight + impact) và holy lance (flight + impact), mỗi hiệu ứng gồm PNG + `.phaser.json` + `.manifest.json`.
+- Giấy phép: **CC0 1.0** — không cần ghi công. Ghi công khuyến khích: `VFX from PVFX Foundry by Pixel VFX Studio (CC0)`.
 
 ## 7. KHÔNG ĐƯỢC DÙNG — CẢNH BÁO BẢN QUYỀN
 

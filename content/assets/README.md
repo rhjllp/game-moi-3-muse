@@ -6,8 +6,8 @@ Phạm vi: chỉ `content/assets/`, theo TASKS.md. Muse 3 chuẩn bị tài nguy
 
 ## Tổng quan
 
-- **Tổng dung lượng pack: 40,7 MB** (giới hạn 50 MB — còn dư 9,3 MB). Đã gồm 2 file nhạc nền CC0 thêm ngày 2026-12-05 (xem mục 2.4).
-- **VFX: 45 file PNG + 45 file `.flipbook.json`** — KanaWorks Sakuga, đã thu nhỏ từ atlas gốc 2048 px xuống **1024 px (tỉ lệ 0,5)** cho mobile.
+- **Tổng dung lượng pack: 40,8 MB** (giới hạn 50 MB — còn dư 9,2 MB). Đã gồm 2 file nhạc nền CC0 thêm ngày 2026-12-05 (xem mục 2.4) và 4 hiệu ứng projectile PVFX thêm ngày 2026-12-05 (xem mục 3).
+- **VFX: 45 file PNG + 45 file `.flipbook.json`** — KanaWorks Sakuga, đã thu nhỏ từ atlas gốc 2048 px xuống **1024 px (tỉ lệ 0,5)** cho mobile — **+ 4 file PNG PVFX** (water bolt, holy lance, mỗi hiệu ứng gồm flight + impact) kèm `.phaser.json` + `.manifest.json`, xem `vfx/pvfx/README-PVFX.md`.
 - **Âm thanh: 36 file OGG** — SpritePilot 16 + Proving Ground 17 + Kenney 1 + nhạc nền 2 (xem mục 2.4).
 - **File lớn nhất: 1,2 MB** (giới hạn 10 MB/file — đạt).
 - **Không cắt bớt file nào.** Toàn bộ 45 ID VFX tìm được trong 18 file chiêu thức (trừ 2 ID xem mục "Thiếu") và toàn bộ tiếng trong bảng ánh xạ `content/audio/sounds.md` đều có mặt.
@@ -175,24 +175,39 @@ Lưu ý loop: cả 2 file đều là loop liền mạch theo mô tả của tác
 
 Chiêu nước lúc cast không có file riêng: layer `spritepilot/spell-cast.ogg` + `proving-ground/skill_water_impact.ogg` (theo bảng ánh xạ trong `sounds.md`).
 
-## 3. ID VFX KHÔNG TÌM THẤY trong repo Sakuga (2 ID)
+## 3. 2 ID VFX THIẾU ĐÃ CÓ FILE THẬT — PVFX Foundry (CC0) — CẬP NHẬT 2026-12-05
 
-| ID trong file chiêu thức | Dùng cho | Lý do | Dự phòng đề xuất |
-|---|---|---|---|
-| `water_projectile` | Keldeo AquaBolt, Totodile WaterGun, Vaporeon WaterGun | Sakuga **không có form projectile cho hệ nước** (chỉ có aura/charge/column/impact/shield/slash) | PVFX Foundry 1.3 có "water bolt" (flight loop + impact) — cần tải tay từ itch.io (xem dưới). Tạm thời Muse 1 dùng `water_impact_01` lúc chạm + `water_charge_01` lúc tụ. |
-| `light_projectile` | Dialga Breath, Eevee Tackle, Mew Psybeam | Sakuga **không có form projectile cho hệ sáng** | PVFX Foundry 1.3 có "holy lance" (flight loop + impact). Tạm thời dùng `light_slash_01` (Mew Psyshock đã dùng) hoặc `light_column_01` làm tia sáng. |
+2 ID `water_projectile` / `light_projectile` trong file chiêu thức KHÔNG tồn tại trong repo
+Sakuga — nhưng nay đã có file thật trong `content/assets/vfx/pvfx/` (xem chi tiết trong
+`vfx/pvfx/README-PVFX.md`). Không còn ID nào thiếu trong pack.
 
-**Về PVFX Foundry:** pack CC0 có đủ 2 hiệu ứng thiếu (water bolt, holy lance) nhưng trang itch.io (`nerijs.itch.io/pvfx-foundry`) chỉ cho tải qua nút Download trên trình duyệt — tải bằng script (curl) ngày 2026-12-05 không lấy được link trực tiếp, và cả pack nặng (1.984 sprite sheet). Vì vậy pack này **không kèm file PVFX**. Muse 1 (hoặc John) tải tay từ itch.io rồi chỉ lấy 2 hiệu ứng water bolt + holy lance (kèm JSON manifest của chúng) bỏ vào `content/assets/vfx/pvfx/`.
+| ID cũ trong file chiêu | File thật thay thế | Dùng cho |
+|---|---|---|
+| `water_projectile` | `vfx/pvfx/water-bolt-flight.png` (6 khung, loop 420 ms) + `vfx/pvfx/water-bolt-impact.png` (18 khung, 1.260 ms) | Keldeo AquaBolt, Totodile WaterGun, Vaporeon WaterGun |
+| `light_projectile` | `vfx/pvfx/holy-lance-flight.png` (8 khung, loop 560 ms) + `vfx/pvfx/holy-lance-impact.png` (17 khung, 1.190 ms) | Dialga Breath, Eevee Swift (×3), Mew Psybeam |
+
+**Nguồn và cách lấy:** PVFX Foundry 1.3.0, CC0 — xuất từ PVFX Studio
+(https://pvfx.deimos.studio/, bản web của pack) ngày 2026-12-05, preset Phaser 3, tier Lit,
+scale 1×, layout Packed; mỗi hiệu ứng kèm `.phaser.json` + `.manifest.json`. File zip gốc
+PVFX-Foundry-1.3.0.zip (39 MB) trên itch.io (https://nerijs.itch.io/pvfx-foundry) KHÔNG tải
+được bằng script lẫn trình duyệt tự động (nút Download mở popup/CDN bị chặn, thử nhiều lần
+đều không bắt đầu truyền file) — nhưng Studio xuất đúng 2 hiệu ứng cần dùng nên không cần
+tải cả pack. Đã cập nhật tên file thật vào 6 file chiêu: dialga, eevee, keldeo, mew,
+totodile, vaporeon trong `content/skills/`.
+
+**Lưu ý khác biệt duy nhất so với file Sakuga:** sheet PVFX là layout Packed (đã trim từng
+frame) nên Muse 1 đọc rect từng frame trong `.phaser.json`, không cắt theo grid/cell;
+`holy-lance-flight.png` là ảnh dọc 68×192, cần xoay 90° nếu chiêu bay ngang.
 
 ## 4. Nguồn nào tải thất bại
 
 - **Không có nguồn nào tải thất bại hoàn toàn.** GitHub API (Sakuga), raw.githubusercontent.com, spritepilot.com, provingground.games, Open Game SFX Index đều tải được ngày 2026-12-05.
-- **PVFX Foundry (itch.io): không tải được bằng script** — chỉ thiếu 2 hiệu ứng projectile ở mục 3, đã ghi rõ cách lấy tay.
+- **PVFX Foundry (itch.io): không tải được zip bằng script lẫn trình duyệt tự động** (popup/CDN bị chặn) — nhưng đã lấy được đúng 2 hiệu ứng cần dùng bằng cách xuất từ PVFX Studio (xem mục 3), nên không còn thiếu file nào.
 - **GitHub API ghi (push) bị 403** như đã biết — pack này chỉ chuẩn bị trong workspace, **chưa đẩy lên GitHub** (việc đẩy là của agent chính qua trình duyệt).
 
 ## 5. Những gì đã cắt bớt
 
-- **Không cắt bớt file VFX hay âm thanh nào.** Pack 40,7 MB < 50 MB nên giữ đủ.
+- **Không cắt bớt file VFX hay âm thanh nào.** Pack 40,8 MB < 50 MB nên giữ đủ.
 - **Đã thu nhỏ atlas VFX 2048 px → 1024 px** (tỉ lệ 0,5, LANCZOS) để vừa ngân sách dung lượng và hợp mobile. File gốc 2048 px tổng 113,3 MB — nếu Muse 1 muốn chất lượng tối đa trên PC thì tải lại bản gốc từ repo Sakuga theo đúng đường dẫn `assets/<hệ>/<id>/<id>.png`.
 - **Đã kèm nhạc nền trận đấu** (2 file, mục 2.4). Chưa kèm nhạc sảnh / nhạc thắng riêng và chưa kèm tiếng kêu Pokémon — xem dưới.
 - **Không kèm tiếng kêu Pokémon** — không dùng âm thanh chính thức của Nintendo (xem `LICENSES.md`).
@@ -203,7 +218,7 @@ Chiêu nước lúc cast không có file riêng: layer `spritepilot/spell-cast.o
 - Mọi file PNG đã kiểm tra bằng lệnh `file` (đều là PNG RGBA thật) và mở bằng PIL để đo kích thước; mọi file `.flipbook.json` đều parse được, có đủ `grid`/`cell`/`frames`.
 - Mọi file OGG đã kiểm tra bằng `file` + `ffprobe` (đều là Ogg Vorbis thật, thời lượng đo được ghi trong bảng trên). 2 file nhạc nền thêm ngày 2026-12-05 cũng đã kiểm tra như vậy: `music_battle_jrpg.ogg` 113,67 s / 2,2 MB, `music_battle_cynic.ogg` 92,08 s / 1,9 MB.
 - Không file nào lỗi/hỏng nên không cần tải lại.
-- Tổng kiểm đếm: 45 PNG + 45 JSON + 36 OGG (34 SFX + 2 nhạc nền) + 1 LICENSE-Sakuga.md = 127 file trong `content/assets/` (cộng README.md + LICENSES.md = 129 file).
+- Tổng kiểm đếm: 49 PNG + 53 JSON VFX (45 Sakuga flipbook + 8 PVFX: 4 phaser + 4 manifest) + 36 OGG (34 SFX + 2 nhạc nền) + 1 LICENSE-Sakuga.md + 1 README-PVFX.md = 140 file trong `content/assets/` (cộng README.md + LICENSES.md = 142 file).
 
 ## 7. Ghi công (tóm tắt — xem đủ trong LICENSES.md)
 
