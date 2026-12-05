@@ -36,22 +36,30 @@ Pack: `content/assets/` (VFX + âm thanh). Toàn văn giấy phép Sakuga xem t�
 - Giấy phép: **CC0 1.0** cho toàn bộ thư mục `audio/` — **không cần ghi công**.
 - Ghi công khuyến khích (không bắt buộc): `Sound effects: Kenney (CC0) via Open Game SFX Index`.
 
-## 5. PVFX Foundry — CHƯA CÓ FILE trong pack (chỉ dự phòng)
+## 5. Nhạc nền — OpenGameArt (2 file trong `audio/music/`) — THÊM NGÀY 2026-12-05
+
+- `music_battle_jrpg.ogg` — Nguồn: https://opengameart.org/content/jrpg-epic-rock-battle-theme-1 — Tác giả: HydroGene — Giấy phép: **CC0 1.0** — **không cần ghi công**. File gốc MP3 đã chuyển sang OGG Vorbis (ffmpeg) để đồng nhất với pack.
+- `music_battle_cynic.ogg` — Nguồn: https://opengameart.org/content/cynic-battle-loop — Tác giả: cynicmusic / Ferk — Giấy phép: **CC0 1.0** — **không cần ghi công**.
+- Ghi công khuyến khích (không bắt buộc): `Music: JRPG Epic Rock Battle Theme #1 by HydroGene (CC0), Cynic Battle Loop by cynicmusic (CC0) via OpenGameArt`.
+
+## 6. PVFX Foundry — CHƯA CÓ FILE trong pack (chỉ dự phòng)
 
 - Nguồn: https://nerijs.itch.io/pvfx-foundry
 - Giấy phép: **CC0 1.0** — không cần ghi công. Nếu sau này tải 2 hiệu ứng water bolt / holy lance về thì ghi: `VFX from PVFX Foundry by Pixel VFX Studio (CC0)` (khuyến khích, không bắt buộc).
 
-## 6. KHÔNG ĐƯỢC DÙNG — CẢNH BÁO BẢN QUYỀN
+## 7. KHÔNG ĐƯỢC DÙNG — CẢNH BÁO BẢN QUYỀN
 
 - **Âm thanh Pokémon chính thức (Nintendo / Game Freak / The Pokémon Company): KHÔNG DÙNG.** Bao gồm tiếng kêu Pokémon, nhạc nền và SFX từ game Pokémon gốc (KHInsider, The Sounds Resource, PokeRogue, Eevee Expo...). Pack này không chứa bất kỳ file nào trong số đó.
 - **Sonniss GDC bundle: KHÔNG DÙNG** (cấm phát hành lại dạng thư viện âm thanh).
 - **TikTok / Facebook: KHÔNG LẤY ASSET** (không có giấy phép tải về rõ ràng).
 
-## 7. Dòng ghi công gợi ý cho màn hình Credits trong game
+## 8. Dòng ghi công gợi ý cho màn hình Credits trong game
 
 ```
 Hiệu ứng chiến đấu: KanaWorks SAKUGA VFX — VFX: KanaWorks_AI (@KanaWorks_AI)
 Âm thanh: SpritePilot Magic Spell SFX (CC0),
   Proving Ground Free SFX Pack Vol. 1 (CC0),
   Kenney Digital Audio (CC0) via Open Game SFX Index
+Nhạc nền: JRPG Epic Rock Battle Theme #1 by HydroGene (CC0),
+  Cynic Battle Loop by cynicmusic (CC0) via OpenGameArt
 ```

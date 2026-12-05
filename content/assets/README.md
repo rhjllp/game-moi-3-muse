@@ -6,9 +6,9 @@ Phạm vi: chỉ `content/assets/`, theo TASKS.md. Muse 3 chuẩn bị tài nguy
 
 ## Tổng quan
 
-- **Tổng dung lượng pack: 36,6 MB** (giới hạn 50 MB — còn dư 13,4 MB).
+- **Tổng dung lượng pack: 40,7 MB** (giới hạn 50 MB — còn dư 9,3 MB). Đã gồm 2 file nhạc nền CC0 thêm ngày 2026-12-05 (xem mục 2.4).
 - **VFX: 45 file PNG + 45 file `.flipbook.json`** — KanaWorks Sakuga, đã thu nhỏ từ atlas gốc 2048 px xuống **1024 px (tỉ lệ 0,5)** cho mobile.
-- **Âm thanh: 34 file OGG** — SpritePilot 16 + Proving Ground 17 + Kenney 1.
+- **Âm thanh: 36 file OGG** — SpritePilot 16 + Proving Ground 17 + Kenney 1 + nhạc nền 2 (xem mục 2.4).
 - **File lớn nhất: 1,2 MB** (giới hạn 10 MB/file — đạt).
 - **Không cắt bớt file nào.** Toàn bộ 45 ID VFX tìm được trong 18 file chiêu thức (trừ 2 ID xem mục "Thiếu") và toàn bộ tiếng trong bảng ánh xạ `content/audio/sounds.md` đều có mặt.
 - **Đủ VFX cho cả 18 chiêu cuối** (Meteor, Time, Phoenix, Edge, Tsunami, Barrage, Storm, Nova, Psystrike, Stampede, Last, Eclipse, Surf, Moonblast, Destiny, Overheat, HydroPump, FusionBolt).
@@ -33,7 +33,8 @@ content/assets/
 └── audio/
     ├── spritepilot/           <- 16 tiếng phép, tên gốc, OGG 48 kHz mono
     ├── proving-ground/        <- 17 tiếng combat, đã đổi tên theo hook trong sounds.md
-    └── kenney/                <- 1 tiếng zap (tâm linh)
+    ├── kenney/                <- 1 tiếng zap (tâm linh)
+    └── music/                 <- 2 nhạc nền trận đấu CC0 (mục 2.4)
 ```
 
 ## Cách Muse 1 dùng (quan trọng)
@@ -52,7 +53,7 @@ content/assets/
 1. Tất cả file OGG, phát trực tiếp được trong trình duyệt. SpritePilot: 48 kHz mono; Proving Ground: 44,1 kHz stereo; Kenney: 44,1 kHz mono.
 2. Quy tắc 1 chiêu = 2 tiếng: `cast` lúc bắt đầu + `impact` lúc chạm (xem bảng dưới). Chiêu cuối thêm `ult_impact.ogg` + sting ngắn đúng frame nổ lớn nhất.
 3. Peak đích: dưới -1 dBTP, whoosh/impact khoảng -16 LUFS (chuẩn trong `sounds.md`). File trong pack chưa normalize lại theo chuẩn này — Muse 1 kiểm tra âm lượng khi tích hợp.
-4. Nhạc nền trận đấu **chưa có trong pack** (chưa chốt — xem `sounds.md` mục 6.1: Daydream `Fight loop` hoặc OpenGameArt CC0 `JRPG Epic Rock Battle Theme #1`).
+4. Nhạc nền trận đấu **đã có trong pack** (mục 2.4): `audio/music/music_battle_jrpg.ogg` (loop 113,7 s) và `audio/music/music_battle_cynic.ogg` (loop 92,1 s), cả hai CC0. Muse 1 chọn 1 trong 2 làm nhạc trận chính, file còn lại làm nhạc boss/sảnh, hoặc loop xen kẽ.
 
 ## 1. Danh sách VFX (45 hiệu ứng Sakuga)
 
@@ -161,7 +162,16 @@ Lưu ý: `miss_whoosh.ogg` (tiếng vung kiếm làm whoosh) và `stun.ogg` (ti�
 |---|---|---|
 | `kenney/skill_psychic_cast.ogg` | 1,02 s | Chiêu tâm linh — cast (Mew Psyshock/Psybeam, gốc `digital-audio/zap1.ogg`) |
 
-### 2.4. Tiếng nước — cast
+### 2.4. Nhạc nền trận đấu — OpenGameArt (2 file, CC0) — THÊM NGÀY 2026-12-05
+
+| File | Thời lượng | Nguồn / giấy phép | Dùng cho |
+|---|---|---|---|
+| `audio/music/music_battle_jrpg.ogg` | 113,67 s | OpenGameArt `JRPG Epic Rock Battle Theme #1` — HydroGene — **CC0 1.0** — https://opengameart.org/content/jrpg-epic-rock-battle-theme-1 — file gốc MP3 đã chuyển sang OGG Vorbis (ffmpeg, q5) để đồng nhất với pack | Nhạc trận đấu chính (rock, dồn dập) — loop |
+| `audio/music/music_battle_cynic.ogg` | 92,08 s | OpenGameArt `Cynic Battle Loop` — cynicmusic / Ferk — **CC0 1.0** — https://opengameart.org/content/cynic-battle-loop — file gốc đã là OGG Vorbis, giữ nguyên | Nhạc trận đấu phương án 2 / nhạc boss — loop |
+
+Lưu ý loop: cả 2 file đều là loop liền mạch theo mô tả của tác giả trên OpenGameArt; Muse 1 nghe thử điểm nối loop trong game trước khi chốt (nếu nghe thấy click ở điểm nối thì cắt/fade 50 ms ở đầu-cuối). Chưa kèm nhạc sảnh / nhạc thắng riêng — Daydream `Epic title` / `Victory fanfare` (xem `sounds.md` mục 6.1) vẫn là phương án dự phòng nếu cần thêm.
+
+### 2.5. Tiếng nước — cast
 
 Chiêu nước lúc cast không có file riêng: layer `spritepilot/spell-cast.ogg` + `proving-ground/skill_water_impact.ogg` (theo bảng ánh xạ trong `sounds.md`).
 
@@ -182,20 +192,21 @@ Chiêu nước lúc cast không có file riêng: layer `spritepilot/spell-cast.o
 
 ## 5. Những gì đã cắt bớt
 
-- **Không cắt bớt file VFX hay âm thanh nào.** Pack 36,6 MB < 50 MB nên giữ đủ.
+- **Không cắt bớt file VFX hay âm thanh nào.** Pack 40,7 MB < 50 MB nên giữ đủ.
 - **Đã thu nhỏ atlas VFX 2048 px → 1024 px** (tỉ lệ 0,5, LANCZOS) để vừa ngân sách dung lượng và hợp mobile. File gốc 2048 px tổng 113,3 MB — nếu Muse 1 muốn chất lượng tối đa trên PC thì tải lại bản gốc từ repo Sakuga theo đúng đường dẫn `assets/<hệ>/<id>/<id>.png`.
-- **Không kèm nhạc nền** (chưa chốt file cuối — xem `sounds.md` mục 6.1).
+- **Đã kèm nhạc nền trận đấu** (2 file, mục 2.4). Chưa kèm nhạc sảnh / nhạc thắng riêng và chưa kèm tiếng kêu Pokémon — xem dưới.
 - **Không kèm tiếng kêu Pokémon** — không dùng âm thanh chính thức của Nintendo (xem `LICENSES.md`).
 - **Không kèm file UI click** — bảng ánh xạ trong `sounds.md` không yêu cầu; cần thì lấy thêm từ Proving Ground (thư mục UI trong pack gốc) hoặc Kenney Interface Sounds.
 
 ## 6. Kiểm chứng đã làm
 
 - Mọi file PNG đã kiểm tra bằng lệnh `file` (đều là PNG RGBA thật) và mở bằng PIL để đo kích thước; mọi file `.flipbook.json` đều parse được, có đủ `grid`/`cell`/`frames`.
-- Mọi file OGG đã kiểm tra bằng `file` + `ffprobe` (đều là Ogg Vorbis thật, thời lượng đo được ghi trong bảng trên).
+- Mọi file OGG đã kiểm tra bằng `file` + `ffprobe` (đều là Ogg Vorbis thật, thời lượng đo được ghi trong bảng trên). 2 file nhạc nền thêm ngày 2026-12-05 cũng đã kiểm tra như vậy: `music_battle_jrpg.ogg` 113,67 s / 2,2 MB, `music_battle_cynic.ogg` 92,08 s / 1,9 MB.
 - Không file nào lỗi/hỏng nên không cần tải lại.
-- Tổng kiểm đếm: 45 PNG + 45 JSON + 34 OGG + 1 LICENSE-Sakuga.md = 125 file.
+- Tổng kiểm đếm: 45 PNG + 45 JSON + 36 OGG (34 SFX + 2 nhạc nền) + 1 LICENSE-Sakuga.md = 127 file trong `content/assets/` (cộng README.md + LICENSES.md = 129 file).
 
 ## 7. Ghi công (tóm tắt — xem đủ trong LICENSES.md)
 
 - VFX Sakuga: **ghi công bắt buộc `@KanaWorks_AI`** (VFX: KanaWorks_AI), chỉ dùng khi tổng doanh thu năm dưới 1 triệu USD.
 - SpritePilot / Proving Ground / Kenney (Open Game SFX Index): **CC0 — không bắt buộc ghi công**, nhưng nên ghi nguồn.
+- Nhạc nền OpenGameArt (HydroGene, cynicmusic): **CC0 — không bắt buộc ghi công**, nhưng nên ghi nguồn.
