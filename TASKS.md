@@ -6,9 +6,13 @@ BRIEF: `BRIEF.md` v2 (PokéArena 2D v17). Đọc BRIEF trước khi làm bất c
 
 ## Luật làm việc (đọc kỹ trước khi làm)
 
-### Muse 1 — Điều phối + Code chính (kuli, con này)
-- Nhận ý tưởng duy nhất từ adminsy, giữ BRIEF.md luôn đúng với file game thật.
-- Làm code chính, gộp file từ Muse 2/3, kiểm tra xung đột, sửa lỗi gộp.
+### Muse 1 — VAI TRÒ CHÍNH / NHÂN VẬT CHÍNH (kuli, con này — adminsy chốt 2026-12-05)
+- Là người chính trong 3 Muse: điều phối toàn bộ, nhận ý tưởng duy nhất từ adminsy.
+- Có quyền kiểm tra Muse 2 và Muse 3 đang làm gì: đọc repo, xem commit/file mới,
+  đối chiếu với TASKS.md, báo lại cho adminsy khi có con làm sai / làm thiếu / kẹt.
+- Khi mọi file hoàn tất, có quyền lấy file đó từ repo, gộp vào file game chính,
+  chỉnh sửa, đẩy tệp lên repo, thêm hình ảnh vào file game, và gửi bản cuối cho adminsy.
+- Làm code chính, giữ BRIEF.md luôn đúng với file game thật, sửa lỗi gộp.
 - Xuất bản game thử v1 (1 file HTML chơi được trên điện thoại + máy tính).
 - Kiểm tra cuối trước khi đưa lên mạng.
 
@@ -22,9 +26,16 @@ BRIEF: `BRIEF.md` v2 (PokéArena 2D v17). Đọc BRIEF trước khi làm bất c
   KHÔNG artwork mượt chính thức.
 - Xong thì đẩy file lên repo và báo: đã xong, file nào, ở đâu.
 
-### Muse 3 — Nội dung / Test ONLY
-- Chỉ làm nội dung và test. Chỉ làm trong thư mục `content/` và `test/`.
-- KHÔNG sửa code chính, KHÔNG sửa thiết kế trong `design/`.
+### Muse 3 — Âm thanh + Hiệu ứng chiêu thức + Nội dung / Test ONLY
+- Vai trò: âm thanh và hiệu ứng chiêu thức — tiếng chiêu, tiếng đánh, tiếng gục,
+  nhạc nền (nếu có), và dữ liệu hiệu ứng chiêu: thời gian, sát thương, cooldown,
+  tầm, thứ tự hiệu ứng — kèm nội dung và test.
+- Chỉ làm trong thư mục `content/` và `test/` (âm thanh đặt trong `content/audio/`,
+  dữ liệu chiêu trong `content/`).
+- KHÔNG sửa code chính, KHÔNG sửa thiết kế / hình ảnh trong `design/`.
+  Phân biệt rõ với Muse 2: Muse 2 làm hình ảnh + hiệu ứng hình (sprite, animation,
+  hiệu ứng lửa/nước/điện nhìn thấy được); Muse 3 làm âm thanh + số liệu/cảm giác
+  của chiêu thức và kiểm tra chúng có khớp hình hay không.
 - Xong thì đẩy file lên repo và báo: đã xong, file nào, ở đâu.
 
 ## Việc 0 — Muse 1: đưa file gốc v17 vào repo (làm trước)
@@ -44,12 +55,14 @@ BRIEF: `BRIEF.md` v2 (PokéArena 2D v17). Đọc BRIEF trước khi làm bất c
 - Làm file nào: code game chính ở gốc repo, `BRIEF.md`, `TASKS.md`.
 - Làm gì:
   1. Giữ nguyên lõi đấu 1v1 vs bot đang chạy (18 con, 4 mức khó, rank).
-  2. Gộp thiết kế từ `design/` và nội dung/test từ `content/` + `test/` vào file chính.
-  3. Xử lý mục A–C trong BRIEF: mỗi nút sảnh / chế độ / tướng khóa phải có
+  2. Kiểm tra tiến độ Muse 2 và Muse 3 trong repo (file mới, commit mới),
+     đối chiếu với TASKS.md, báo adminsy khi có con làm sai / thiếu / kẹt.
+  3. Gộp thiết kế từ `design/` và nội dung/test từ `content/` + `test/` vào file chính.
+  4. Được quyền chỉnh sửa, đẩy tệp lên repo, thêm hình ảnh của Muse 2 vào file game.
+  5. Xử lý mục A–C trong BRIEF: mỗi nút sảnh / chế độ / tướng khóa phải có
      quyết định làm thật hoặc ẩn đi — không để nút chết.
-  4. Xuất v1: 1 file HTML chơi được trên điện thoại + máy tính.
-- Xong thì báo gì: link v1 chơi thử + danh sách nút/chế độ nào đã làm thật,
-  nút nào đã ẩn, nút nào dời vòng sau.
+  6. Xuất v1: 1 file HTML chơi được trên điện thoại + máy tính, gửi bản cuối cho adminsy.
+- Xong thì báo gì: link v1 chơi thử + danh sách nút/chế độ nào đã làm thật, nút nào đã ẩn, nút nào dời vòng sau, hình/âm thanh nào đã gắn vào game.
 - Trạng thái: CHỜ VIỆC 0 + chờ Muse 2/3.
 
 ## Việc 2 — Muse 2: Pokémon 2D vẽ, full mọi góc + hiệu ứng (việc chính)
@@ -122,10 +135,19 @@ BRIEF: `BRIEF.md` v2 (PokéArena 2D v17). Đọc BRIEF trước khi làm bất c
 > Chỉ làm trong thư mục design/, không sửa code chính, không làm 3D/2.5D.
 > Làm xong bảng angles-checklist.md 18 con × 8 góc rồi đẩy file lên repo và báo lại.
 
-## Việc 3 — Muse 3: nội dung / test
+## Việc 3 — Muse 3: âm thanh + hiệu ứng chiêu thức + nội dung / test
 
 - Ai làm: Muse 3
 - Làm file nào: chỉ trong `content/` và `test/`:
+  - `content/audio/sounds.md` — danh sách âm thanh cần có: tiếng đánh thường,
+    tiếng từng chiêu (lửa/nước/điện/bóng tối…), tiếng khiên vỡ, tiếng gục,
+    tiếng thắng/thua, nhạc nền. Mỗi tiếng: file nào, dùng lúc nào, nguồn +
+    giấy phép, dung lượng. File âm thanh (nếu có) đặt trong `content/audio/`.
+  - `content/skill-effects.md` — hiệu ứng chiêu thức từng con: 18 con × 5 chiêu,
+    mỗi chiêu ghi rõ thời gian, sát thương, cooldown, tầm, hiệu ứng hình
+    đi kèm là gì (để khớp với hình của Muse 2), âm thanh đi kèm là gì.
+    Đây là phần "hiệu ứng chiêu thức" Muse 3 đảm nhận — về số liệu và âm thanh,
+    không vẽ lại hình.
   - `content/unlock.md` — cách mở khóa từng Pokémon trong 18 con: con nào có
     sẵn, con nào mở bằng gì, điều kiện hiển thị trên thẻ.
   - `content/balance.md` — bảng cân bằng 18 con: máu thật/tốc độ/chiêu hiện tại,
@@ -138,22 +160,27 @@ BRIEF: `BRIEF.md` v2 (PokéArena 2D v17). Đọc BRIEF trước khi làm bất c
     (tên nút, mô tả ngắn, thông báo khi chưa đủ điều kiện).
   - `test/checklist.md` — checklist test: 18 con × 5 chiêu, bot 4 mức,
     rank +1/−1, thoát giữa trận, lưu lại sau tải lại, điện thoại xoay ngang,
-    máy tính WASD/JUIOP. Mỗi mục: bước làm, kết quả đúng, kết quả thực tế, lỗi.
+    máy tính WASD/JUIOP, kiểm tra âm thanh + hiệu ứng chiêu có khớp hình không.
+    Mỗi mục: bước làm, kết quả đúng, kết quả thực tế, lỗi.
   - `test/bugs.md` — lỗi tìm được khi chơi v1, ghi rõ: màn hình nào, con nào,
     bước tái hiện, ảnh/chụp màn hình nếu có.
   - KHÔNG làm: không sửa `Poke_Arena_2D_v17.html`, không sửa `design/`,
     không đổi sprite, không tự sửa code để "fix nhanh".
   - Xong thì báo gì: đã xong, liệt kê file trong `content/` và `test/`,
-    ghi rõ con nào cần chỉnh cân bằng và lỗi nào nghiêm trọng nhất.
+    ghi rõ con nào cần chỉnh cân bằng, tiếng chiêu nào còn thiếu,
+    và lỗi nào nghiêm trọng nhất.
   - Trạng thái: CHƯA BẮT ĐẦU — đọc BRIEF.md v2 trong repo trước.
 
 ### Câu lệnh dán sẵn cho Muse 3
 
 > Đọc BRIEF.md và TASKS.md trong repo game-moi-3-muse, làm đúng việc của Muse 3.
-> Chỉ làm nội dung/test trong thư mục content/ và test/, không sửa code chính,
-> không sửa thiết kế. Làm: cách mở khóa 18 Pokémon, bảng cân bằng 18 con,
-> bot 4 mức khó khác nhau ra sao, chữ cho nút sảnh, checklist test đầy đủ
-> và file bugs.md. Đẩy file lên repo rồi báo lại.
+> Vai trò của bạn: âm thanh + hiệu ứng chiêu thức + nội dung/test.
+> Chỉ làm trong thư mục content/ và test/, không sửa code chính, không sửa thiết kế.
+> Làm: danh sách âm thanh (content/audio/sounds.md), hiệu ứng chiêu thức 18 con × 5 chiêu
+> (content/skill-effects.md: thời gian, sát thương, cooldown, tầm, âm thanh đi kèm),
+> cách mở khóa 18 Pokémon, bảng cân bằng 18 con, bot 4 mức khó,
+> chữ cho nút sảnh, checklist test đầy đủ và file bugs.md.
+> Đẩy file lên repo rồi báo lại.
 
 ## Quy trình làm việc
 
@@ -165,8 +192,7 @@ BRIEF: `BRIEF.md` v2 (PokéArena 2D v17). Đọc BRIEF trước khi làm bất c
    "2 con kia xong rồi, gộp đi". Muse 1 gộp vào file game chính, sửa lỗi gộp,
    xuất v1 chơi thử được.
 4. **Bước 7 — Test và sửa:** adminsy chơi thử v1, ghi lỗi vào `test/bugs.md`
-   hoặc báo trực tiếp. Lỗi hình → Muse 2, lỗi nội dung/test → Muse 3,
-   lỗi code → Muse 1. Sửa xong quay lại Bước 6. Lặp đến khi adminsy bảo "ổn".
+   hoặc báo trực tiếp. Lỗi hình / hiệu ứng hình → Muse 2, lỗi âm thanh / hiệu ứng chiêu thức / nội dung / test → Muse 3, lỗi code / gộp file → Muse 1. Sửa xong quay lại Bước 6. Lặp đến khi adminsy bảo "ổn".
 5. **Bước 8 — Đưa lên mạng:** adminsy chọn hosting hoặc GitHub Pages.
    Muse 1 chuẩn bị file cuối + hướng dẫn, adminsy duyệt mới tải lên thật.
 
